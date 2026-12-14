@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light dark;
+  --background: #ffffff;
+  --surface: #fff;
+  --foreground: #1d1d1f;
+  --muted: #f2f2f7;
+  --muted-foreground: #5c5c63;
+  --primary: #0066cc;
+  --primary-hover: #0057b8;
+  --primary-foreground: #fff;
+  --accent: #e9f3ff;
+  --accent-foreground: #064c9b;
+  --map-highlight: #f1cd77;
+  --stamp: #30240f;
+  --stamp-surface: #ffd27d;
+  --border: #dedee3;
+  --input: #85858d;
+  --ring: #0066cc;
+  --action-fill: #0071e3;
+  --action-hover: #0065cf;
+  --destructive: #b52428;
+  --sea: #005fbf;
+  --clay: #595961;
+  --font-display: var(--font-sans);
+  --font-sans: -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', 'Be Vietnam Pro', sans-serif;
+  --motion-press: 90ms;
+  --motion-settle: 260ms;
+  --ease-out: cubic-bezier(.2,.72,.24,1);
+  --glass: rgb(255 255 255 / .84);
+  --glass-edge: rgb(0 0 0 / .09);
+  --glass-blur: saturate(145%) blur(22px);
+  --vl-header-height: 64px;
+  --vl-tabs-height: 0px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #000000;
+    --surface: #1c1c1e;
+    --foreground: #f5f5f7;
+    --muted: #29292c;
+    --muted-foreground: #bababf;
+    --primary: #71baff;
+    --primary-hover: #9fcfff;
+    --primary-foreground: #05192e;
+    --accent: #102a48;
+    --accent-foreground: #9acfff;
+    --border: #38383d;
+    --input: #87878e;
+    --ring: #81c4ff;
+    --destructive: #ffaaa9;
+    --sea: #8ec5ff;
+    --clay: #d0d0d6;
+    --glass: rgb(28 28 30 / .86);
+    --glass-edge: rgb(255 255 255 / .15);
+  }
+}
+@media (prefers-contrast: more), (prefers-reduced-transparency: reduce) {
+  :root { --glass: var(--surface); --glass-blur: none; --glass-edge: var(--input); }
+}
+@media (prefers-contrast: more) {
+  :root { --muted-foreground: var(--foreground); --border: var(--input); }
+}
+@media (max-width: 700px) {
+  :root { --vl-header-height: 0px; --vl-tabs-height: calc(78px + env(safe-area-inset-bottom)); }
+}
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-stamp: var(--stamp);
+  --color-stamp-surface: var(--stamp-surface);
+}

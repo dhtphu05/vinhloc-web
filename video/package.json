@@ -1,0 +1,14 @@
+{
+  "name": "vinh-loc-welcome",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549"
+  }
+}

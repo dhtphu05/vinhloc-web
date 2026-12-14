@@ -1,0 +1,68 @@
+.guide-listen,.guide button,.guide-tools,.guide-controls,.guide-tools span,.guide-seek {
+  display:flex; align-items:center; justify-content:center; gap:6px;
+}
+.guide-listen {
+  align-self:flex-start; max-width:100%; flex-wrap:wrap; min-height:44px; padding:0 14px; gap:9px; margin-bottom:16px;
+  border-radius:24px; font-size:.875rem; font-weight:600; color:#173d42; background:#e0e9ea;
+  font-variant-numeric:tabular-nums;
+}
+.guide-listen span {font-size:.8rem; font-weight:500; opacity:.86;}
+.reel-number .guide-listen { margin:12px auto 0; background:#0b2839bd; color:white; backdrop-filter:blur(8px); }
+.guide { font-size:.85rem; font-weight:530; color:#173d42; background:#eaf0f0; border-radius:22px; padding:4px 14px 12px; font-variant-numeric:tabular-nums; }
+.guide button { min-width:44px; min-height:44px; border-radius:24px; }
+.guide-tools { justify-content:space-between; flex-wrap:wrap; }
+.guide-tools span { margin-right:auto; }
+.guide-tools div { display:flex; position:relative; isolation:isolate; }
+.guide-tools div::before,.guide-tools button[aria-pressed=true]::before { position:absolute; content:''; inset:6px 0; border-radius:22px; background:#15313a14; z-index:-1; }
+.guide-tools button[aria-pressed] { position:relative; font-size:.78rem; }
+.guide-tools button[aria-pressed=true]::before { background:white; box-shadow:0 1px 4px #06161b20; }
+.guide-seek { gap:10px; font-size:.77rem; }
+.guide-seek div { min-width:0; flex:1; position:relative; display:flex; align-items:center; gap:min(2px,1%); height:32px; }
+.guide-seek i { flex:1; border-radius:2px; background:currentColor; opacity:.32; }
+.guide-seek [data-past=true] { opacity:1; }
+.guide-seek input { position:absolute; inset:-6px 0; opacity:0; width:100%; height:44px; cursor:pointer; }
+.guide-seek div:focus-within { outline:2px solid; outline-offset:3px; }
+.guide-controls { margin-top:7px; justify-content:space-between; flex-wrap:wrap; }
+.guide-controls .guide-play { background:#173d42; color:white; width:46px; height:46px; }
+.guide-controls button:not(:first-child) { font-size:.82rem; gap:4px; }
+.guide-controls button:last-child { padding-inline:7px; }
+.guide p:not([hidden]) { margin:12px 0 0; line-height:1.6; font-size:1rem; font-weight:400; }
+.reel-story .guide { color:#f7faf7; background:#ffffff12; }
+.reel-story .guide-tools div::before { background:#081f27a1; }
+.reel-story .guide-tools button[aria-pressed=true],.reel-story .guide-play { color:#173d42; }
+.reel-story .guide-play { background:#dfe5ff; }
+.reel-story .guide { margin-bottom:14px; }
+@media (max-width:900px) {
+  .ck-page[data-stage=arrival] .guide-listen { background:#0925318c; color:white; border:1px solid #ffffff60; backdrop-filter:blur(16px); }
+}
+@media (max-height:720px) {
+  .guide-listen { margin-bottom:9px; }
+  .guide { padding:0 10px 8px; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .guide-listen,.guide button {transition:transform 160ms ease-out,background 180ms ease;}
+  .guide-listen:active,.guide button:active {transform:scale(.95);}
+  .guide-play .lucide-loader-circle { animation:guide-loading 1s linear infinite; }
+  @keyframes guide-loading {to {transform:rotate(360deg);}}
+}
+.reel-number:has(.guide-listen) .ck-receipt { margin-bottom:0; }
+.reel-number:has(.guide-listen) .reel-credit { margin-top:auto; padding-top:48px; }
+.xp-stories .guide { margin-block:18px; }
+@media (max-height:720px) {
+  .reel-number:has(.guide-listen) .reel-credit { padding-top:8px; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .guide-seek i { transition:opacity 140ms linear; }
+  .guide p:not([hidden]),.guide-play svg:not(.lucide-loader-circle),.guide-listen svg { animation:guide-show 220ms var(--ease-out); }
+  .guide-listen:has(.lucide-pause) span::before {
+    content:''; display:inline-block; vertical-align:middle; width:12px; height:14px; margin-right:6px;
+    background:linear-gradient(currentColor 0 0) left center,linear-gradient(currentColor 0 0) center,linear-gradient(currentColor 0 0) right center;
+    background-repeat:no-repeat; animation:guide-level 760ms ease-in-out infinite alternate;
+  }
+  @keyframes guide-level {
+    from { background-size:2px 44%,2px 96%,2px 32%; }
+    45% { background-size:2px 76%,2px 34%,2px 82%; }
+    to { background-size:2px 24%,2px 68%,2px 52%; }
+  }
+  @keyframes guide-show { from { opacity:.3; translate:0 4px; } }
+}

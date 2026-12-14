@@ -1,0 +1,20 @@
+.wl-film,.wl-film video { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.wl-film video { object-fit:cover; opacity:0; }
+.wl-film[data-playing=true] video { opacity:1; }
+.wl-controls {
+  position:absolute; top:12px; right:12px; display:flex; align-items:center; gap:8px;
+  z-index:1; pointer-events:auto; --ring:white;
+}
+.wl-controls button,.ck-replay {
+  display:grid; place-items:center; min-width:44px; min-height:44px; color:white; border-radius:100px;
+  background:#06121fb0; border:1px solid #ffffff59; backdrop-filter:var(--glass-blur);
+}
+.wl-controls button:last-child { padding:8px 16px; font-size:max(14px,.88rem); font-weight:550; }
+.wl-track { position:absolute; inset:auto 8% 5px; height:2px; z-index:1; overflow:hidden; border-radius:6px; background:#ffffff57; }
+.wl-track span { display:block; width:100%; height:100%; background:white; transform:scaleX(0); transform-origin:left; }
+@media (prefers-reduced-motion:no-preference) {
+  .wl-track span { transition:transform .24s linear; }
+  .wl-film video { transition:opacity 180ms ease; }
+  .wl-controls button,.ck-replay { transition:scale 180ms var(--ease-out); }
+  .wl-controls button:active,.ck-replay:active { scale:.94; transition-duration:80ms; }
+}

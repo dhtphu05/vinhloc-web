@@ -1,0 +1,3 @@
+.xp-diagram { margin: 1rem auto 1.75rem; width: 100%; max-width: 40rem; }
+.xp-diagram svg { display: block; width: 100%; height: auto; border-radius: 18px; font-family: var(--font-sans); }
+.xp-diagram figcaption { margin-top: .65rem; color: var(--muted-foreground); font-size: .86rem; line-height: 1.55; text-align: left; }

@@ -1,0 +1,211 @@
+import {expect} from '@playwright/test'
+import {test} from './fixtures'
+
+// Keep interaction tests independent of provider availability and tile quotas.
+test.beforeEach(async ({page}) => {
+  await page.route(/^https:\/\/(api\.mapbox\.com|tile\.openstreetmap\.org)\//, route => route.fulfill({
+    contentType:'image/svg+xml', body:'<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"/>',
+  }))
+})
+
+test('Vẫn tải được ghim với nền OpenStreetMap khi Mapbox từ chối truy cập', async ({page}) => {
+  await page.route('https://api.mapbox.com/**',route => route.fulfill({status:403}))
+  await page.goto('/ban-do?loai=nha-nghi')
+  await expect(page.locator('.leaflet-tile-loaded').first()).toHaveAttribute('src',/^https:\/\/tile\.openstreetmap\.org\//)
+  await expect(page.locator('.xp-marker').first()).toBeVisible()
+  await expect(page.locator('.xp-mapbox-credit')).toHaveCount(0)
+})
+
+test('Tìm điểm, chọn ghim, mở bài và quay lại bản đồ đang lọc', async ({page,activate}) => {
+  await page.goto('/ban-do')
+  const search = page.getByRole('searchbox',{name:'Tìm địa điểm'})
+  await search.fill('cua bien tu hien')
+  await expect(page.locator('.xp-route-link strong').first()).toHaveText('Cửa biển Tư Hiền')
+  await activate(page.getByRole('button',{name:'Xem ghim Cửa biển Tư Hiền'}))
+  await expect(page).toHaveURL(/diem=P01/)
+  await expect(page.locator('.leaflet-marker-icon.xp-marker-selected')).toHaveCount(1)
+  await expect(page.getByRole('link',{name:'Nguồn vị trí'})).toHaveAttribute('href',/^https:/)
+  await activate(page.getByRole('link',{name:'Xem địa điểm',exact:true}))
+  await expect(page).toHaveURL(/diem\/cua-bien-tu-hien/)
+  await expect(page.getByRole('link',{name:'Chỉ đường'})).toHaveCount(0)
+  await page.goBack()
+  await expect(search).toHaveValue('cua bien tu hien')
+  await activate(page.getByRole('button',{name:'Xóa tìm kiếm'}))
+  await page.getByRole('combobox',{name:'Khu vực'}).selectOption('nearby')
+  await expect(search).toHaveValue('')
+  await expect(page.locator('.xp-route-link').first()).toBeVisible()
+  await expect(page.getByRole('link',{name:/Cửa biển Tư Hiền/})).toHaveCount(0)
+})
+
+test('Nếu tile bị chặn vẫn đọc được danh sách và thử tải lại', async ({page,activate}) => {
+  await page.route('https://api.mapbox.com/**',r=>r.abort())
+  await page.route('https://tile.openstreetmap.org/**',r=>r.abort())
+  await page.goto('/ban-do')
+  await expect(page.getByText('Bản đồ chưa tải được')).toBeVisible()
+  await activate(page.getByRole('button',{name:'Xem danh sách điểm dừng'}))
+  await activate(page.getByRole('link',{name:/Cửa biển Tư Hiền/}).first())
+  await expect(page.getByRole('heading',{level:1})).toHaveText('Cửa biển Tư Hiền')
+})
+
+test('Lọc chỗ ăn và nghỉ, mở đúng cơ sở và quay lại đúng nhóm', async ({page,activate}) => {
+  await page.goto('/ban-do')
+  for (const name of ['Nhà nghỉ','Quán ăn','Nhà hàng']) {
+    await activate(page.getByRole('button',{name,exact:true}))
+    await expect(page.getByRole('button',{name,exact:true})).toHaveAttribute('aria-pressed','true')
+    const result = page.locator('.xp-route-link').first()
+    await expect(result).toBeVisible()
+    const title = await result.locator('strong').innerText()
+    await activate(result)
+    await expect(page.getByRole('heading',{level:1})).toHaveText(title)
+    await expect(page.getByRole('link',{name:/Chỉ đường|Mở QR thử/})).toHaveCount(0)
+    await expect(page.getByRole('link',{name:/Xem nguồn/}).first()).toHaveAttribute('href',/^https:/)
+    await activate(page.getByRole('link',{name:'Các điểm dừng'}))
+    await expect(page.getByRole('button',{name,exact:true})).toHaveAttribute('aria-pressed','true')
+  }
+})
+
+test('Phóng to cụm, thu về toàn vùng và mở ghim trên bản đồ', async ({page,activate}) => {
+  await page.emulateMedia({reducedMotion:'reduce'})
+  await page.goto('/')
+  await activate(page.getByRole('link',{name:'Nhà nghỉ',exact:true}))
+  await expect(page).toHaveURL(/loai=nha-nghi/)
+  await expect(page.getByRole('button',{name:'Nhà nghỉ',exact:true,pressed:true})).toBeInViewport({ratio:1})
+  const cluster = page.locator('.xp-marker-grouped')
+  await expect(cluster.first()).toBeVisible()
+  await expect(cluster.first()).toHaveText('')
+  await expect(cluster.first().locator('.lucide-bed-double')).toBeVisible()
+  await expect(cluster.first().locator('.lucide-plus')).toBeVisible()
+  await expect(page.getByRole('heading',{name:'Bản đồ Vinh Lộc'})).toBeInViewport()
+  const count = await page.locator('.xp-marker').count()
+  await activate(cluster.first())
+  await expect.poll(() => page.locator('.xp-marker').count()).toBeGreaterThan(count)
+  await activate(page.getByRole('button',{name:'Xem toàn vùng'}))
+  await expect(page.locator('.xp-marker')).toHaveCount(count)
+  await page.getByRole('searchbox').fill('nguyet anh')
+  await activate(page.getByRole('button',{name:'Nhà nghỉ Nguyệt Ánh',exact:true}))
+  await activate(page.getByRole('link',{name:'Xem địa điểm'}))
+  for (const name of ['Trip.com','Traveloka']) {
+    await expect(page.getByRole('link',{name:'Xem nguồn · ' + name})).toBeVisible()
+  }
+  await activate(page.getByRole('link',{name:'Xem trên bản đồ'}))
+  await expect(page.getByRole('searchbox')).toHaveValue('nguyet anh')
+  await expect(page.locator('.xp-marker-selected')).toHaveCount(1)
+})
+
+test('Lọc tuyến, chọn ghim và giữ tuyến khi mở trang tiếng Anh', async ({page,activate}) => {
+  await page.goto('/ban-do?lang=en')
+  const route = page.getByRole('combobox',{name:'Explore a route'})
+  await expect(page.locator('.xp-leaflet')).toBeVisible()
+  await route.selectOption('dam-cau-hai-va-chua-nui-tuy-van')
+  const lagoon=page.locator('.xp-marker[title="Đầm Cầu Hai"]')
+  await expect(lagoon).toHaveAccessibleName('1 · Đầm Cầu Hai')
+  await expect(lagoon).toHaveText('')
+  const option = route.locator('option').filter({hasText:/Mỹ Lợi/}).first()
+  const slug = (await option.getAttribute('value'))!
+  await route.selectOption(slug)
+  await expect(page.locator('.xp-route-link')).toHaveCount(4)
+  await expect(page.locator('.xp-route-link strong').first()).toHaveText('Chợ Mỹ Lợi')
+  await activate(page.getByRole('button',{name:'Show pin for Đình làng Mỹ Lợi'}))
+  await expect(page.locator('.xp-marker-selected')).toHaveAccessibleName(/2 · Đình làng Mỹ Lợi/)
+  await expect(page.locator('.xp-marker-selected .lucide-landmark')).toBeVisible()
+  await expect(page.locator('.xp-marker-selected')).toHaveText('')
+  await expect(page.locator('.xp-route-link[aria-current] strong')).toHaveText('Đình làng Mỹ Lợi')
+  await activate(page.getByRole('link',{name:'View place'}))
+  await expect(page).toHaveURL(/diem\/dinh-lang-my-loi/)
+  expect(new URL(page.url()).searchParams.get('tuyen')).toBe(slug)
+  expect(new URL(page.url()).searchParams.get('lang')).toBe('en')
+  await page.goBack()
+  await expect(route).toHaveValue(slug)
+  await expect(page.locator('.xp-marker-selected')).toBeVisible()
+  await activate(page.getByRole('button',{name:'Show all pins'}))
+  const pin = page.getByRole('button',{name:'Show pin for Đình làng Mỹ Lợi'})
+  await pin.press('Enter')
+  await expect(page.getByRole('link',{name:'View place'})).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(pin).toBeFocused()
+})
+
+test('Bản đồ phủ màn hình, chọn điểm và mở đúng tọa độ nguồn', async ({page,activate})=>{
+  await page.setViewportSize({width:390,height:844})
+  await page.goto('/ban-do')
+  const map=page.locator('.xp-leaflet')
+  await expect(map).toBeVisible()
+  await expect.poll(async()=>Math.round((await map.boundingBox())?.height??0)).toBeGreaterThanOrEqual(840)
+  await expect(page.getByRole('searchbox')).toBeInViewport()
+  await expect(page.getByRole('button',{name:'Danh sách'})).toBeInViewport()
+  await expect(page.locator('.xp-marker svg').first()).toBeVisible()
+  await page.getByRole('searchbox').fill('cua bien tu hien')
+  const pin=page.getByRole('button',{name:'Cửa biển Tư Hiền',exact:true})
+  await activate(pin)
+  const card=page.getByRole('dialog',{name:'Cửa biển Tư Hiền'})
+  await expect(card).toBeInViewport({ratio:1})
+  await expect(card).toContainText('16.352463, 107.910466')
+  await expect(card.getByRole('link',{name:'Mở Google Maps'})).toHaveAttribute('href',/query=16.352463%2C107.910466$/)
+  await expect(card.getByRole('link',{name:'Check-in'})).toHaveAttribute('href','/q/cua-bien-tu-hien')
+  await expect(card.getByRole('link',{name:'Chỉ đường'})).toHaveCount(0)
+  const box=await page.locator('.xp-marker-selected').boundingBox()
+  expect(box!.y+box!.height).toBeLessThan((await card.boundingBox())!.y)
+  await activate(card.getByRole('button',{name:'Xem tất cả ghim'}))
+  await activate(page.getByRole('button',{name:'Danh sách'}))
+  await expect(page.locator('.xp-route-link').first()).toBeInViewport()
+})
+
+test('Định vị chỉ sau thao tác, đóng cảnh báo nếu máy từ chối quyền',async({page,activate})=>{
+  await page.setViewportSize({width:390,height:844})
+  await page.addInitScript(()=>Object.defineProperty(navigator,'geolocation',{value:{
+    getCurrentPosition:(success:PositionCallback,error:PositionErrorCallback)=>{
+      if (!sessionStorage.getItem('denied')) {
+        sessionStorage.setItem('denied','yes')
+        error({code:1} as GeolocationPositionError)
+      } else success({coords:{latitude:16.35,longitude:107.91}} as GeolocationPosition)
+    },
+  }}))
+  await page.goto('/ban-do')
+  const locate=page.getByRole('button',{name:'Vị trí của tôi'})
+  await expect(locate).toBeVisible()
+  expect(await page.evaluate(()=>sessionStorage.getItem('denied'))).toBeNull()
+  await activate(locate)
+  await expect(page.getByText(/Chưa lấy được vị trí/)).toBeVisible()
+  await activate(page.getByRole('button',{name:'Đóng',exact:true}))
+  await activate(locate)
+  const gps=page.locator('.leaflet-overlay-pane path')
+  await expect(gps).toBeInViewport()
+  await page.setViewportSize({width:390,height:730})
+  await expect.poll(async()=>Math.round((await gps.boundingBox())!.y)).toBeCloseTo(357,-1)
+})
+
+test('Nằm ngang vẫn thấy ghim và đóng được thẻ địa điểm',async({page,activate})=>{
+  await page.setViewportSize({width:667,height:320})
+  await page.goto('/ban-do?diem=P01')
+  const card=page.getByRole('dialog',{name:'Cửa biển Tư Hiền'})
+  await expect(card).toBeInViewport()
+  const pin=page.locator('.xp-marker-selected')
+  await expect(pin).toBeInViewport({ratio:1})
+  const box=(await pin.boundingBox())!
+  expect(box.x+box.width).toBeLessThan((await card.boundingBox())!.x)
+  await activate(card.getByRole('button',{name:'Xem tất cả ghim'}))
+  await expect(card).toHaveCount(0)
+  await expect(page.getByRole('searchbox')).toBeVisible()
+})
+
+test('Chỉ rõ điểm tiếp cận khi địa danh rộng có cổng hoặc bến',async({page})=>{
+  await page.goto('/ban-do?diem=P30')
+  const card=page.getByRole('dialog',{name:'Hồ Truồi'})
+  await expect(card).toContainText('Bến thuyền hồ Truồi')
+  await expect(card.getByRole('link',{name:'Mở Google Maps'})).toHaveAttribute('href',/16.2546629%2C107.7893588$/)
+  await expect(card.getByRole('link',{name:'Chỉ đường'})).toHaveCount(0)
+})
+
+test('Ghim sân tháp tách khỏi cụm ghim lối lên núi',async({page})=>{
+  await page.setViewportSize({width:390,height:844})
+  await page.goto('/ban-do?diem=P20')
+  await expect(page.locator('.xp-marker-selected')).toBeInViewport()
+  const nearest=await page.locator('.xp-marker').evaluateAll(pins=>{
+    const tower=pins.find(p=>p.classList.contains('xp-marker-selected'))!.getBoundingClientRect()
+    return Math.min(...pins.filter(p=>!p.classList.contains('xp-marker-selected')).map(p=>{
+      const box=p.getBoundingClientRect()
+      return Math.hypot(box.x-tower.x,box.y-tower.y)
+    }))
+  })
+  expect(nearest).toBeGreaterThan(52)
+})

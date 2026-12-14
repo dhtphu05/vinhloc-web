@@ -1,0 +1,74 @@
+.ck-stop-meta {
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:0 10px;
+  color:var(--primary); font-weight:600; font-size:.82rem;
+}
+.ck-stop-meta time { font-weight:400; }
+.ck-resume {
+  display:flex; align-items:center; gap:14px; background:var(--muted); color:var(--primary);
+  padding:16px 18px; border-radius:20px;
+}
+.ck-resume span { color:var(--muted-foreground); font-size:.85rem; }
+.ck-resume strong { display:block; font-size:1rem; color:var(--foreground); }
+.ck-resume svg:last-child { margin-left:auto; }
+.ck-book-actions .ck-reset { color:var(--muted-foreground); font-weight:500; }
+.ck-reset-veil { position:fixed; inset:0; z-index:100; background:rgb(0 0 0 / 38%); }
+.ck-reset-dialog {
+  position:fixed; top:50%; left:50%; translate:-50% -50%; z-index:101;
+  width:min(21rem,100% - 32px); max-height:calc(100dvh - 40px); overflow:auto;
+  background:var(--surface); color:var(--foreground); box-shadow:0 12px 50px #0002;
+  border-radius:24px; text-align:center; padding-top:22px;
+}
+.ck-reset-dialog h2 { font:650 1.2rem/1.35 var(--font-display); letter-spacing:-.02em; }
+.ck-reset-dialog p { margin:8px 22px 18px; font-size:.925rem; line-height:1.5; text-wrap:pretty; }
+.ck-reset-dialog div { display:grid; grid-template-columns:2fr 3fr; border-top:1px solid var(--border); }
+.ck-reset-dialog button { font-weight:600; padding:12px 6px; min-height:50px; outline-offset:-5px; color:var(--primary); }
+.ck-reset-dialog button + button { border-left:1px solid var(--border); }
+.ck-reset-dialog button + button,.ck-reset-dialog [role=alert] { color:var(--destructive); }
+.ck-reset-dialog button:active { background:var(--muted); scale:1; }
+.ck-reset-dialog button:disabled { opacity:.5; }
+@media (max-width:640px) {
+  .ck-journey.vl-shell-width { margin-top:20px; }
+  .ck-journey .ck-journey-grid { margin-top:16px; gap:20px; }
+  .ck-journey .ck-progress { min-height:clamp(164px,21svh,216px); }
+  .ck-journey .ck-progress::before { background:linear-gradient(0deg,#060a14f5,#0c152773 75%,#0c152712); }
+  .ck-journey .ck-book-actions { justify-content:center; margin-top:12px; row-gap:6px; }
+  .ck-journey .ck-timeline a { padding-block:12px; }
+  .ck-journey .ck-timeline { margin-bottom:12px; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .ck-reset-veil { animation:ck-veil-in 180ms var(--ease-out); }
+  .ck-reset-dialog { animation:ck-confirm-in 220ms var(--ease-out); }
+  .ck-reset-veil[data-state=closed],.ck-reset-dialog[data-state=closed] { animation:ck-veil-out 140ms ease-in both; }
+}
+@keyframes ck-veil-in { from { opacity:0; } }
+@keyframes ck-veil-out { to { opacity:0; } }
+@keyframes ck-confirm-in { from { opacity:0; scale:1.045; } }
+
+/* On short screens the tab bar already has a map shortcut. */
+@media (max-height:790px) and (max-width:640px) {
+  .ck-journey[data-complete=true] { margin-block:12px calc(var(--vl-tabs-height) + 32px); }
+  .ck-journey[data-complete=true] .ck-journey-grid { margin-top:10px; gap:14px; }
+  .ck-journey[data-complete=true] .ck-progress { min-height:134px; padding:14px 18px; gap:8px; }
+  .ck-journey[data-complete=true] .ck-map-button { display:none; }
+  .ck-journey[data-complete=true] .ck-timeline a { padding-block:6px; }
+  .ck-journey[data-complete=true] :is(h2,.ck-timeline) { margin-bottom:4px; }
+  .ck-journey[data-complete=true] .ck-book-actions { margin-top:4px; }
+}
+@media (max-width:359px) {
+  .ck-mini-stamp { padding-inline:8px; }
+  .ck-journey .ck-timeline a { gap:8px; }
+  .ck-stop strong { font-size:.92rem; }
+  .ck-stop-meta { gap:6px; font-size:.76rem; }
+  .ck-stop-meta time { font-size:inherit; }
+}
+.ck-tour-select {
+  display:block; color:var(--foreground); background:var(--muted);
+  min-height:46px; border:1px solid var(--glass-edge); border-radius:14px;
+  padding:8px 14px; margin-top:16px; width:min(32rem,100%); font-weight:550; text-overflow:ellipsis;
+}
+.ck-stages li {min-width:0;overflow-wrap:anywhere;}
+.ck-cover-photo:has(svg) {filter:brightness(.8);}
+@media (max-width:640px) {
+  .ck-journey[data-complete=true] .ck-tour-select {margin-top:8px;}
+  .ck-journey[data-complete=true] .ck-journey-header p {margin-top:2px;}
+}

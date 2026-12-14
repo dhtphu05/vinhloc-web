@@ -1,0 +1,28 @@
+.xp-map-page .xp-directory-search:has(.v2-geocode-button) { position:relative; gap:4px; }
+.xp-directory-search .v2-geocode-button {
+  color:var(--primary); width:40px; height:40px; transition:background .16s,scale .16s;
+}
+.xp-directory-search .v2-geocode-button[aria-expanded=true] { background:var(--xp-tint); }
+.v2-address-panel {
+  position:absolute; top:calc(100% + 8px); left:0; z-index:10; width:100%; min-width:min(300px, 100vw - 60px);
+  padding:4px 14px 12px; overflow:auto; max-height:min(50dvh,390px); overscroll-behavior:contain;
+  border-radius:21px; color:var(--foreground); background:color-mix(in srgb,var(--surface) 96%,transparent);
+  backdrop-filter:blur(22px) saturate(1.4); box-shadow:0 3px 24px #172b3a29; font-size:.91rem;
+}
+.v2-address-panel header { display:flex; align-items:center; justify-content:space-between; }
+.v2-address-panel header button { margin-right:-8px; }
+.v2-address-panel [role=status] { color:var(--xp-subtle); font-size:.81rem; margin-bottom:6px; }
+.v2-address-panel .v2-address-hit {
+  display:flex; gap:10px; text-align:left; align-items:center; width:100%; min-height:48px; height:auto;
+  padding-block:10px; border-radius:0; border-top:1px solid var(--xp-line); line-height:1.4;
+}
+.v2-address-hit svg { flex:none; color:var(--primary); }
+.v2-address-hit:active,.v2-address-hit:hover { color:var(--primary); }
+@media (max-width:370px) {
+  .xp-map-page .xp-directory-search:has(.v2-geocode-button)>svg { display:none; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .v2-geocode-button:active { scale:.92; }
+  .v2-address-panel { animation:v2-geocode-in .18s var(--ease-out); }
+  @keyframes v2-geocode-in { from { opacity:0; transform:translateY(-6px); } }
+}

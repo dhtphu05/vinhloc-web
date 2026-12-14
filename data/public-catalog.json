@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "mode": "pilot",
+  "heroImage": {
+    "src": "/images/tu-hien-hero.webp",
+    "author": "HaiLit",
+    "source": "https://commons.wikimedia.org/wiki/File:Fishinh.jpg",
+    "alt": "Cầu Tư Hiền bắc qua mặt nước, phía trước là những giàn lưới và cọc tre ven bờ.",
+    "focus": "42% 54%",
+    "license": "CC0 1.0",
+    "approvedAt": "2026-12-12"
+  },
+  "route": {
+    "id": "R01",
+    "slug": "tu-hien-ham-rong-diem-truong",
+    "name": "Tư Hiền – Hàm Rồng – Diêm Trường",
+    "proposed": true,
+    "placeIds": [
+      "P01",
+      "P02",
+      "P05"
+    ],
+    "fallbackPlaceId": "P09"
+  },
+  "routes": [],
+  "places": [
+    {
+      "id": "P01",
+      "name": "Cửa biển Tư Hiền",
+      "slug": "cua-bien-tu-hien",
+      "kind": "Cửa biển",
+      "area": "Khu Vinh Hiền cũ, phía Vinh Lộc",
+      "shortName": "Tư Hiền",
+      "summary": "Giữa đầm Cầu Hai và biển, những con thuyền kể chuyện đời sống vùng cửa nước.",
+      "sourceIds": [
+        "S04",
+        "S05"
+      ],
+      "qrEnabled": false,
+      "qrApprovedAt": null,
+      "coordinates": null,
+      "image": {
+        "src": "/images/tu-hien-card.webp",
+        "author": "Khoitran1957",
+        "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%ADa_T%C6%B0_Hi%E1%BB%81n.jpg",
+        "alt": "Những chiếc thuyền và lồng nuôi ven bờ cửa biển Tư Hiền.",
+        "focus": "65% 55%",
+        "license": "CC BY-SA 4.0",
+        "approvedAt": "2026-12-12"
+      },
+      "access": "unverified"
+    },
+    {
+      "id": "P02",
+      "name": "Biển Hàm Rồng",
+      "slug": "bien-ham-rong",
+      "kind": "Bãi biển",
+      "area": "Khu Phụ An, Vinh Hiền cũ",
+      "shortName": "Hàm Rồng",
+      "summary": "Dải bờ biển dưới chân núi Linh Thái mở ra một góc nhìn khác về làng chài.",
+      "sourceIds": [
+        "S05"
+      ],
+      "qrEnabled": false,
+      "qrApprovedAt": null,
+      "coordinates": null,
+      "image": {
+        "src": "/images/ham-rong-card.webp",
+        "author": "Minhkknd",
+        "source": "https://commons.wikimedia.org/wiki/File:Bi%E1%BB%83n_H%C3%A0m_R%E1%BB%93ng_1.jpg",
+        "alt": "Sóng vỗ vào bãi đá trên bờ cát ở biển Hàm Rồng.",
+        "focus": "48% 55%",
+        "license": "CC BY-SA 4.0",
+        "approvedAt": "2026-12-12"
+      },
+      "access": "unverified"
+    },
+    {
+      "id": "P05",
+      "name": "Đình làng Diêm Trường",
+      "slug": "dinh-diem-truong",
+      "kind": "Đình làng",
+      "area": "Thôn Diêm Trường",
+      "shortName": "Diêm Trường",
+      "summary": "Từ ngôi đình làng, lần theo câu chuyện mở đất của cư dân vùng đầm phá.",
+      "sourceIds": [
+        "S07"
+      ],
+      "qrEnabled": false,
+      "qrApprovedAt": null,
+      "coordinates": null,
+      "image": null,
+      "access": "unverified"
+    },
+    {
+      "id": "P09",
+      "name": "Chợ Vinh Hiền",
+      "slug": "cho-vinh-hien",
+      "kind": "Chợ",
+      "area": "Khu Vinh Hiền cũ",
+      "shortName": "Chợ Vinh Hiền",
+      "summary": "Một điểm dự phòng trên hành trình tìm hiểu đời sống ven đầm.",
+      "sourceIds": [
+        "S16"
+      ],
+      "qrEnabled": false,
+      "qrApprovedAt": null,
+      "coordinates": null,
+      "image": null,
+      "access": "unverified"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S04",
+      "title": "Cửa biển Tư Hiền – Tiềm năng phát triển kinh tế biển",
+      "publisher": "Báo Tin tức / TTXVN",
+      "url": "https://baotintuc.vn/cua-bien-tu-hien-tiem-nang-phat-trien-kinh-te-bien-o-hue-post658023.html"
+    },
+    {
+      "id": "S05",
+      "title": "Làng bên biển Hàm Rồng hoang sơ",
+      "publisher": "Báo Thanh Niên",
+      "url": "https://thanhnien.vn/nhung-ngoi-lang-tuyet-dep-ven-bien-lang-ben-bien-ham-rong-hoang-so-185250826130603597.htm"
+    },
+    {
+      "id": "S07",
+      "title": "Đình làng Diêm Trường",
+      "publisher": "Trang TTĐT xã Vinh Lộc",
+      "url": "https://vinhloc.hue.gov.vn/Du-Lich-old/Thong-tin-du-khach/Thong-tin-can-biet/%C4%90iem-tham-quan-vui-choi-cua-Phuong/tb/Dinh-lang-Diem-Truong-766091"
+    },
+    {
+      "id": "S16",
+      "title": "Danh mục đầu tư phát triển chợ kèm KH 425",
+      "publisher": "UBND thành phố Huế",
+      "url": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2025/Thang11/00.00.H57-425-KH-UBND-2025-PL1_signed.pdf#page=22"
+    }
+  ],
+  "stories": [],
+  "providers": [],
+  "products": [],
+  "offerings": []
+}

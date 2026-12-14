@@ -1,0 +1,1184 @@
+{
+  "schema_version": "1.0",
+  "checked_online_on": "2026-12-12",
+  "mode": "staging",
+  "scope": "Xã Vinh Lộc, thành phố Huế",
+  "public_routing": "Enable a listing only after verifying the venue, current service, hours and publication consent. Set the QR flag separately after site permission.",
+  "route_candidates": [
+    {
+      "id": "R01",
+      "name": "Tư Hiền – Hàm Rồng – Diêm Trường",
+      "point_ids": [
+        "P01",
+        "P02",
+        "P05"
+      ],
+      "fallback_point_id": "P09",
+      "status": "proposed",
+      "order_is_provisional": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Nghị quyết 1675/NQ-UBTVQH15",
+      "publisher": "Cổng TTĐT Chính phủ",
+      "source_type": "Văn bản",
+      "publication_date_text": "2025-06-16",
+      "supports": "Điều 1 mục 27 và Điều 2. Vinh Lộc gồm Vinh Hưng, Vinh Mỹ, Giang Hải, Vinh Hiền. Chính quyền mới hoạt động từ 01/07/2025.",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1675-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-hue-nam-2025-119250616195617897.htm"
+    },
+    {
+      "id": "S02",
+      "title": "DL-2026-0022 — Xây dựng thương hiệu Vinh Lộc",
+      "publisher": "UBND xã Vinh Lộc / Nền tảng 3 nhà",
+      "source_type": "Đề xuất công khai",
+      "publication_date_text": "2026-07-01",
+      "supports": "Điểm đến, sản phẩm, dịch vụ còn liên kết hạn chế. Là bối cảnh dự án.",
+      "url": "https://3nha.hue.gov.vn/xay-dung-thuong-hieu-vinh-loc--diem-den-du-lich-dam-pha-va-bien-gop-phan-phat-trien-kinh-te---xa-NDcwfEFwcA2.html"
+    },
+    {
+      "id": "S03",
+      "title": "Kế hoạch 638/KH-UBND phát triển du lịch Huế",
+      "publisher": "UBND thành phố Huế / Thư Viện Pháp Luật",
+      "source_type": "Văn bản đăng lại",
+      "publication_date_text": "2026-11-17",
+      "supports": "Nêu hướng phát triển tuyến Cầu Hai – cửa biển Tư Hiền, sinh kế ngư dân và ẩm thực. Đây là định hướng phát triển.",
+      "url": "https://thuvienphapluat.vn/van-ban/Van-hoa-Xa-hoi/Ke-hoach-638-KH-UBND-2026-phat-trien-du-lich-Hue-735373.aspx?tab=7"
+    },
+    {
+      "id": "S04",
+      "title": "Cửa biển Tư Hiền – Tiềm năng phát triển kinh tế biển",
+      "publisher": "Báo Tin tức / TTXVN",
+      "source_type": "Báo chí",
+      "publication_date_text": "2026-04-14",
+      "supports": "Vai trò của cửa biển với cảnh quan và sinh kế. Giờ ghé/xuống nước cần kiểm tra tại chỗ.",
+      "url": "https://baotintuc.vn/cua-bien-tu-hien-tiem-nang-phat-trien-kinh-te-bien-o-hue-post658023.html"
+    },
+    {
+      "id": "S05",
+      "title": "Làng bên biển Hàm Rồng hoang sơ",
+      "publisher": "Báo Thanh Niên",
+      "source_type": "Báo chí",
+      "publication_date_text": "2025-08-26",
+      "supports": "Hàm Rồng, Phụ An, Linh Thái (núi Rùa), Túy Vân và tên cũ Tư Dung.",
+      "url": "https://thanhnien.vn/nhung-ngoi-lang-tuyet-dep-ven-bien-lang-ben-bien-ham-rong-hoang-so-185250826130603597.htm"
+    },
+    {
+      "id": "S06",
+      "title": "Hồ sơ Chùa Thánh Duyên",
+      "publisher": "Kho dữ liệu Văn hóa số Quốc gia",
+      "source_type": "Hồ sơ văn hóa",
+      "publication_date_text": null,
+      "supports": "Vị trí chân núi/gần đầm, tên gọi, quốc tự triều Nguyễn và bài Vân Sơn thắng tích.",
+      "url": "https://cdt.gov.vn/data/chua-thanh-duyen"
+    },
+    {
+      "id": "S07",
+      "title": "Đình làng Diêm Trường",
+      "publisher": "Trang TTĐT xã Vinh Lộc",
+      "source_type": "Cổng xã",
+      "publication_date_text": null,
+      "supports": "Địa điểm, ý nghĩa lịch sử làng. Cần gặp người quản lý để xác nhận giờ và quyền tiếp cận.",
+      "url": "https://vinhloc.hue.gov.vn/Du-Lich-old/Thong-tin-du-khach/Thong-tin-can-biet/%C4%90iem-tham-quan-vui-choi-cua-Phuong/tb/Dinh-lang-Diem-Truong-766091"
+    },
+    {
+      "id": "S08",
+      "title": "Thương mại điện tử mở rộng thị trường nông đặc sản",
+      "publisher": "Báo Công Thương",
+      "source_type": "Báo chí",
+      "publication_date_text": null,
+      "supports": "Cơ sở Ri Nguyễn tại thôn Diêm Trường và năm sản phẩm được bài báo nêu.",
+      "url": "https://congthuong.vn/thanh-pho-hue-thuong-mai-dien-tu-mo-rong-thi-truong-nong-dac-san-480551.html"
+    },
+    {
+      "id": "S09",
+      "title": "Mắm truyền thống Vinh Lộc",
+      "publisher": "Tạp chí Nông nghiệp hữu cơ",
+      "source_type": "Báo chí",
+      "publication_date_text": null,
+      "supports": "Chuyến khảo sát ngày 28/10 nêu Ri Nguyễn và Bé Ngọc tại Diêm Trường. Bé Ngọc duy trì chế biến thủ công.",
+      "url": "https://nongnghiephuuco.vn/mam-truyen-thong-vinh-loc-sang-tao-doi-moi-huong-toi-su-phat-trien-ben-vung-18177.html"
+    },
+    {
+      "id": "S10",
+      "title": "64 sản phẩm công nghiệp nông thôn tiêu biểu năm 2023",
+      "publisher": "Liên hiệp các Hội KH&KT Huế",
+      "source_type": "Danh mục công bố",
+      "publication_date_text": "2023",
+      "supports": "Danh mục ghi Nước mắm, mắm Mệ Em tại Vinh Mỹ cũ. Dùng đúng loại công nhận năm 2023.",
+      "url": "https://husta.vn/cong-nhan-64-san-pham-cong-nghiep-nong-thon-tieu-bieu-cap-tinh-nam-2023/"
+    },
+    {
+      "id": "S11",
+      "title": "Vinh Lộc chuyển hướng phát triển nông nghiệp sạch",
+      "publisher": "Huế Ngày Nay / Báo Mới đăng lại",
+      "source_type": "Báo chí",
+      "publication_date_text": null,
+      "supports": "Nêu dưa lưới Vinh Hưng, rau hữu cơ Vinh Mỹ, dầu lạc Mỹ Á, HTX Mỹ Hải và xưởng ép thôn Mỹ Cảnh.",
+      "url": "https://baomoi.com/vinh-loc-chuyen-huong-phat-trien-nong-nghiep-sach-c53825360.epi"
+    },
+    {
+      "id": "S12",
+      "title": "Quyết định 1974/QĐ-UBND về kế hoạch OCOP",
+      "publisher": "UBND tỉnh Thừa Thiên Huế / Thư Viện Pháp Luật",
+      "source_type": "Văn bản đăng lại",
+      "publication_date_text": "2022-08-18",
+      "supports": "Danh mục lịch sử nêu đầu mối dưa lưới, HTX Mỹ Hải và đồ lưu niệm gỗ Văn Thịnh. Kế hoạch không thay giấy phân hạng hiện hành.",
+      "url": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Quyet-dinh-1974-QD-UBND-2022-Ke-hoach-trien-khai-moi-xa-mot-san-pham-Thua-Thien-Hue-528605.aspx?tab=2"
+    },
+    {
+      "id": "S13",
+      "title": "Bến Thuyền Đầm Thủy Tú Tam Giang",
+      "publisher": "HueCity",
+      "source_type": "Trang du lịch",
+      "publication_date_text": null,
+      "supports": "Nêu bến và Homestay Thủy Tú gần chùa Diêm Phụng. Cần đối chiếu tên, vị trí và trạng thái hoạt động.",
+      "url": "https://huecity.net/sinh-thai/ben-thuyen-dam-thuy-tu-tam-giang/"
+    },
+    {
+      "id": "S14",
+      "title": "Lễ hội đua thuyền xã Vinh Lộc lần thứ I",
+      "publisher": "Tạp chí Việt Nam Hương Sắc",
+      "source_type": "Báo chí",
+      "publication_date_text": null,
+      "supports": "Sự kiện ngày 26/02/2026 tại đầm phá thôn Trung Hưng. Lịch đợt sau chưa được xác nhận trong bộ dữ liệu.",
+      "url": "https://tapchivietnamhuongsac.vn/hue-ron-rang-le-hoi-dua-thuyen-truyen-thong-xa-vinh-loc-lan-thu-i-5133.html"
+    },
+    {
+      "id": "S15",
+      "title": "Nhà thờ họ Đoàn tại xã Vinh Lộc",
+      "publisher": "Cổng TTĐT Huế / trang xã A Lưới 1 đăng lại",
+      "source_type": "Trang chính quyền",
+      "publication_date_text": null,
+      "supports": "Di tích kiến trúc ở thôn 3, gắn với lịch sử làng Mỹ Lợi. Truy cập cần xác minh trực tiếp.",
+      "url": "https://aluoi1.hue.gov.vn/Du-khach/Thong-tin-du-khach/Kham-pha-Hue/tb/Nha-tho-ho-Doan-xa-Vinh-Loc-thanh-pho-Hue-Di-tich-kien-truc-nghe-thuat-571357"
+    },
+    {
+      "id": "S16",
+      "title": "Danh mục đầu tư phát triển chợ kèm KH 425",
+      "publisher": "UBND thành phố Huế",
+      "source_type": "Văn bản",
+      "publication_date_text": "2025",
+      "supports": "Bản PDF trang 22, dòng 50 ghi Chợ Vinh Hiền thuộc xã Vinh Lộc. Kiểm tra hoạt động sau các hạng mục dự kiến.",
+      "url": "https://hue.gov.vn/Portals/0/Uploads/VBPL/Nam2025/Thang11/00.00.H57-425-KH-UBND-2025-PL1_signed.pdf#page=22"
+    },
+    {
+      "id": "S17",
+      "title": "Giữ làng mắm Vinh Hiền",
+      "publisher": "Huế Ngày Nay",
+      "source_type": "Báo chí",
+      "publication_date_text": null,
+      "supports": "Tư liệu ghi nhận quy trình ủ trong lu sành ở Vinh Hiền. Thời gian trong bài áp dụng cho mô tả được ghi nhận.",
+      "url": "https://huengaynay.vn/amp.aspx?newid=90285"
+    },
+    {
+      "id": "S18",
+      "title": "Núi Túy Vân",
+      "publisher": "Cổng TTĐT thành phố Huế",
+      "source_type": "Cổng thành phố",
+      "publication_date_text": null,
+      "supports": "Thông tin thắng cảnh, bài thơ và văn bia. Kiểm tra lối tham quan với đơn vị quản lý.",
+      "url": "https://hue.gov.vn/Du-dia-chi/tb/Nui-Tuy-Van-590604"
+    }
+  ],
+  "points": [
+    {
+      "id": "P01",
+      "slug": "cua-bien-tu-hien",
+      "name": "Cửa biển Tư Hiền",
+      "kind": "Cửa biển",
+      "area": "Khu Vinh Hiền cũ, phía Vinh Lộc",
+      "priority": "Ưu tiên khảo sát",
+      "summary": "Đọc cảnh quan nơi đầm gặp biển và mối liên hệ với nghề đánh bắt.",
+      "source_ids": [
+        "S04",
+        "S05"
+      ],
+      "verification_action": "Chọn điểm dừng phía Vinh Lộc cùng người quản lý. Đo tọa độ và lối tiếp cận. Không lấy tâm cửa biển làm ghim.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P02",
+      "slug": "bien-ham-rong",
+      "name": "Biển Hàm Rồng",
+      "kind": "Bãi biển",
+      "area": "Khu Phụ An, Vinh Hiền cũ",
+      "priority": "Ưu tiên khảo sát",
+      "summary": "Quan sát dải bờ biển và núi Linh Thái từ điểm dừng đã kiểm tra.",
+      "source_ids": [
+        "S05"
+      ],
+      "verification_action": "Xác nhận lối xuống, vị trí bảng và thời điểm có khách. Giờ, bãi đỗ và dịch vụ còn trống.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P03",
+      "slug": "chua-thanh-duyen",
+      "name": "Chùa Thánh Duyên",
+      "kind": "Di tích Phật giáo",
+      "area": "Núi Túy Vân, khu Vinh Hiền cũ",
+      "priority": "Mở rộng",
+      "summary": "Câu chuyện quốc tự và cách người xưa nhìn thắng cảnh Túy Vân.",
+      "source_ids": [
+        "S06",
+        "S18"
+      ],
+      "verification_action": "Kiểm tra khu vực mở cửa, quyền đặt bảng và ghi hình. Ưu tiên điểm ngoài không gian hành lễ.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P04",
+      "slug": "nui-tuy-van",
+      "name": "Núi Túy Vân",
+      "kind": "Thắng cảnh",
+      "area": "Ven đầm Cầu Hai, khu Vinh Hiền cũ",
+      "priority": "Mở rộng",
+      "summary": "Tìm hiểu các tên Thúy Vân và Túy Vân qua hồ sơ văn hóa.",
+      "source_ids": [
+        "S06",
+        "S18"
+      ],
+      "verification_action": "Gắn cùng cụm chùa. Chỉ tạo trạm riêng khi có điểm dừng độc lập được xác nhận.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P05",
+      "slug": "dinh-diem-truong",
+      "name": "Đình làng Diêm Trường",
+      "kind": "Đình làng",
+      "area": "Thôn Diêm Trường",
+      "priority": "Ưu tiên khảo sát",
+      "summary": "Tư liệu về lịch sử mở đất và lập làng vùng đầm phá.",
+      "source_ids": [
+        "S07"
+      ],
+      "verification_action": "Gặp đầu mối quản lý đình, kiểm tra cổng, mái hiên, vị trí bảng và giờ tiếp cận.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P06",
+      "slug": "thon-diem-truong",
+      "name": "Thôn Diêm Trường",
+      "kind": "Cụm nghề",
+      "area": "Xã Vinh Lộc",
+      "priority": "Cụm nội dung",
+      "summary": "Khám phá câu chuyện mắm qua những cơ sở được báo chí ghi nhận.",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "verification_action": "Không gắn QR cho cả thôn. Dùng ghim tại đình hoặc cơ sở đã đồng ý, ghi rõ nơi bán và nơi sản xuất.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P07",
+      "slug": "lang-phu-an",
+      "name": "Làng Phụ An",
+      "kind": "Làng ven biển",
+      "area": "Khu Vinh Hiền cũ, gần Tư Hiền",
+      "priority": "Mở rộng",
+      "summary": "Bối cảnh làng nằm giữa vùng cửa biển và hai ngọn núi.",
+      "source_ids": [
+        "S05"
+      ],
+      "verification_action": "Xác minh ranh và điểm công cộng. Không ghi địa chỉ nhà dân thành điểm tham quan.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P08",
+      "slug": "nui-linh-thai",
+      "name": "Núi Linh Thái (núi Rùa)",
+      "kind": "Thắng cảnh",
+      "area": "Khu Hàm Rồng, Vinh Hiền cũ",
+      "priority": "Cụm nội dung",
+      "summary": "Chi tiết cảnh quan nhận ra từ khu vực Hàm Rồng.",
+      "source_ids": [
+        "S05"
+      ],
+      "verification_action": "Đưa vào câu chuyện quan sát từ xa. Chỉ hướng dẫn đường lên khi có dữ liệu đã kiểm tra.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P09",
+      "slug": "cho-vinh-hien",
+      "name": "Chợ Vinh Hiền",
+      "kind": "Chợ",
+      "area": "Khu Vinh Hiền cũ",
+      "priority": "Dự phòng",
+      "summary": "Ứng viên để tìm hiểu hành vi mua quà và các quầy hàng trong vùng.",
+      "source_ids": [
+        "S16"
+      ],
+      "verification_action": "Xác minh tình trạng hoạt động, giờ đông, ban quản lý, và quầy hàng nếu được công khai.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P10",
+      "slug": "ben-thuy-tu",
+      "name": "Bến thuyền Thủy Tú",
+      "kind": "Bến ven đầm",
+      "area": "Nguồn du lịch ghi tại Vinh Lộc",
+      "priority": "Mở rộng",
+      "summary": "Một đầu mối khảo sát cảnh quan ven đầm.",
+      "source_ids": [
+        "S13"
+      ],
+      "verification_action": "Đối chiếu địa chỉ, tình trạng bến, quản lý, loại hoạt động thực sự có. Chưa lập lời mời đi thuyền.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P11",
+      "slug": "dam-trung-hung",
+      "name": "Khu vực đầm phá thôn Trung Hưng",
+      "kind": "Địa điểm sự kiện",
+      "area": "Thôn Trung Hưng",
+      "priority": "Cụm nội dung",
+      "summary": "Địa điểm lễ hội đua thuyền cấp xã năm 2026.",
+      "source_ids": [
+        "S14"
+      ],
+      "verification_action": "Chỉ dùng như tư liệu sự kiện đã diễn ra. Xác nhận lịch kỳ sau trước khi đưa lên lịch du lịch.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P12",
+      "slug": "nha-tho-ho-doan",
+      "name": "Nhà thờ họ Đoàn",
+      "kind": "Di tích dòng họ",
+      "area": "Thôn 3, khu Mỹ Lợi",
+      "priority": "Mở rộng",
+      "summary": "Tư liệu kiến trúc và lịch sử lập làng Mỹ Lợi.",
+      "source_ids": [
+        "S15"
+      ],
+      "verification_action": "Hỏi người quản lý về quyền vào, ghi hình và công khai thông tin.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    },
+    {
+      "id": "P13",
+      "slug": "xuong-dau-my-canh",
+      "name": "Xưởng ép dầu tại Mỹ Cảnh",
+      "kind": "Cơ sở sản xuất",
+      "area": "Thôn Mỹ Cảnh",
+      "priority": "Mở rộng",
+      "summary": "Đầu mối để tìm hiểu chế biến dầu lạc của địa phương.",
+      "source_ids": [
+        "S11"
+      ],
+      "verification_action": "Xác minh đơn vị vận hành, ghim xưởng, nơi bán, việc đón khách. Giữ kín địa chỉ cụ thể tới khi được phép.",
+      "lat": null,
+      "lon": null,
+      "qr_permission": null,
+      "access_verified_at": null,
+      "status": "source_only"
+    }
+  ],
+  "stories": [
+    {
+      "id": "C01",
+      "point_id": "P01",
+      "title": "Đầm gặp biển",
+      "prompt": "Ở nơi giao nhau giữa đầm và biển, bạn nhận ra điều gì?",
+      "draft_copy": "Tư Hiền là cửa biển gắn với cảnh quan Cầu Hai và sinh kế người dân ven nước. Hãy nhìn về hai phía từ điểm dừng được hướng dẫn, rồi để ý sự khác nhau giữa mặt nước phía đầm và phía biển.",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "verification_action": "Lời kể về con nước từ người làm nghề địa phương.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C02",
+      "point_id": "P01",
+      "title": "Tư Hiền từng có tên gì?",
+      "prompt": "Tên Tư Dung xuất hiện trong tư liệu nào?",
+      "draft_copy": "Các tư liệu về vùng cửa biển ghi tên cũ Tư Dung. Tên gọi này giúp nối cảnh quan trước mắt với văn bia, thơ và những ghi chép lịch sử về khu vực.",
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "verification_action": "Nếu bổ sung giai thoại, ghi rõ là truyền kể và đối chiếu với tư liệu.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C03",
+      "point_id": "P02",
+      "title": "Hàm Rồng dưới chân núi",
+      "prompt": "Từ điểm dừng này, bạn có nhận ra ngọn núi gần bãi biển?",
+      "draft_copy": "Bãi Hàm Rồng nằm dưới chân Linh Thái, cạnh cửa biển Tư Hiền. Câu chuyện về bờ cát, núi và làng ven biển bắt đầu từ những gì khách có thể nhìn thấy tại chỗ.",
+      "source_ids": [
+        "S05"
+      ],
+      "verification_action": "Chụp ảnh chiều nhìn thấy núi, chỉ dẫn góc quan sát hợp lệ.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C04",
+      "point_id": "P03",
+      "title": "Một quốc tự của Huế",
+      "prompt": "Vì sao chùa Thánh Duyên được gọi là quốc tự?",
+      "draft_copy": "Kho dữ liệu văn hóa ghi Thánh Duyên được xếp vào hàng quốc tự dưới triều Nguyễn. Chùa nằm trên núi Túy Vân, sát đầm Cầu Hai.",
+      "source_ids": [
+        "S06"
+      ],
+      "verification_action": "Xin phép trước khi thu âm, chụp ảnh hoặc ghi tên người kể.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C05",
+      "point_id": "P04",
+      "title": "Hai cách gọi một ngọn núi",
+      "prompt": "Thúy Vân hay Túy Vân?",
+      "draft_copy": "Cả hai tên đều xuất hiện trong tư liệu về thắng cảnh. Bài Vân Sơn thắng tích của vua Thiệu Trị gắn với cảnh núi và chùa Thánh Duyên.",
+      "source_ids": [
+        "S06",
+        "S18"
+      ],
+      "verification_action": "Dùng một tên chính trên bản đồ và thêm tên còn lại để tìm kiếm.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C06",
+      "point_id": "P05",
+      "title": "Đình làng và dấu mở đất",
+      "prompt": "Một ngôi đình kể chuyện lập làng bằng cách nào?",
+      "draft_copy": "Tư liệu địa phương giới thiệu đình Diêm Trường trong lịch sử cư dân mở đất và lập làng vùng đầm phá phía nam Thuận Hóa. Đây là điểm bắt đầu để tìm hiểu đời sống cộng đồng của làng.",
+      "source_ids": [
+        "S07"
+      ],
+      "verification_action": "Xin người giữ đình đối chiếu nội dung, xin phép chụp ảnh.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C07",
+      "point_id": "P06",
+      "title": "Từ vùng nước đến hũ mắm",
+      "prompt": "Nguyên liệu địa phương đi qua chặng nào trước khi thành món mang về?",
+      "draft_copy": "Ở Diêm Trường, nghề mắm gắn sản vật biển và đầm Cầu Hai với công việc chế biến. Báo chí đã ghi nhận hai cơ sở Ri Nguyễn và Bé Ngọc tại thôn.",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "verification_action": "Xin hộ chọn một công đoạn có thể quay hoặc mô tả.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C08",
+      "point_id": "P06",
+      "title": "Nghề mắm lên kênh bán mới",
+      "prompt": "Một chai mắm từ Diêm Trường được giới thiệu ra ngoài vùng bằng cách nào?",
+      "draft_copy": "Báo Công Thương ghi nhận cơ sở Ri Nguyễn kết hợp sản xuất mắm với bán hàng qua kênh số. Có thể dùng câu chuyện này để giới thiệu sinh kế hôm nay bên cạnh kỹ thuật chế biến truyền thống.",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "verification_action": "Hỏi hộ về kênh bán họ đồng ý công khai, tránh dùng số đơn cũ làm số liệu dự án.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C09",
+      "point_id": "P07",
+      "title": "Làng ở giữa biển và núi",
+      "prompt": "Vì sao làng Phụ An là một điểm nhìn phù hợp để kể chuyện vùng cửa biển?",
+      "draft_copy": "Phụ An nằm cạnh Tư Hiền, dưới vùng có núi Túy Vân và Linh Thái. Từ làng, câu chuyện cảnh quan có thể nối tiếp sang bãi Hàm Rồng.",
+      "source_ids": [
+        "S05"
+      ],
+      "verification_action": "Xác minh điểm dừng công cộng và xin ảnh từ người dân.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C10",
+      "point_id": "P11",
+      "title": "Một ngày đua thuyền ở Trung Hưng",
+      "prompt": "Mọi người đã tụ họp ở đoạn đầm nào?",
+      "draft_copy": "Ngày 26/02/2026, lễ hội đua thuyền cấp xã lần thứ I diễn ra tại khu vực đầm phá thôn Trung Hưng. Nguồn tư liệu mô tả sự kiện như sinh hoạt văn hóa cộng đồng.",
+      "source_ids": [
+        "S14"
+      ],
+      "verification_action": "Dùng ảnh được cấp phép. Lịch năm sau chờ thông báo.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C11",
+      "point_id": "P12",
+      "title": "Mỹ Lợi qua một di tích dòng họ",
+      "prompt": "Địa danh nào trong hồ sơ cho biết làng xưa?",
+      "draft_copy": "Hồ sơ giới thiệu nhà thờ họ Đoàn ở thôn 3 và dẫn địa chí về quá trình lập làng Mỹ Toàn, tên gắn với Mỹ Lợi ngày nay.",
+      "source_ids": [
+        "S15"
+      ],
+      "verification_action": "Đối chiếu cách gọi tại làng trước khi công khai.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C12",
+      "point_id": "P13",
+      "title": "Từ hạt lạc đến chai dầu",
+      "prompt": "Chai dầu gắn với cánh đồng và xưởng nào?",
+      "draft_copy": "Tư liệu về nông nghiệp Vinh Lộc ghi nhận vùng trồng lạc của HTX Mỹ Hải và xưởng ép tại Mỹ Cảnh. Sản phẩm dầu lạc Mỹ Á là một hướng để kể chuyện sinh kế ngoài nghề biển.",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "verification_action": "Hỏi HTX về nguồn nguyên liệu và dây chuyền nào được công bố.",
+      "status": "editorial_draft",
+      "media_url": null
+    },
+    {
+      "id": "C13",
+      "point_id": "P06",
+      "title": "Lu sành và mắm Vinh Hiền",
+      "prompt": "Vì sao người làm mắm cần chờ lâu?",
+      "draft_copy": "Một ghi chép về nghề mắm Vinh Hiền mô tả nguyên liệu được ủ trong lu sành. Thời gian và các thao tác thay đổi theo loại mắm và quy trình của từng cơ sở.",
+      "source_ids": [
+        "S17"
+      ],
+      "verification_action": "Hỏi từng hộ về quy trình riêng, không áp dụng mốc thời gian trong bài cho mọi sản phẩm.",
+      "status": "editorial_draft",
+      "media_url": null
+    }
+  ],
+  "providers": [
+    {
+      "id": "H01",
+      "name": "Mắm Ri Nguyễn",
+      "kind": "Cơ sở chế biến",
+      "area": "Thôn Diêm Trường",
+      "source_state": "Mới từ nguồn",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "verification_action": "Ưu tiên hỏi quầy bán lẻ, giờ bán, điểm giao hàng và hoạt động có thể đón khách.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    },
+    {
+      "id": "H02",
+      "name": "Mắm Bé Ngọc",
+      "kind": "Cơ sở chế biến",
+      "area": "Thôn Diêm Trường",
+      "source_state": "Mới từ nguồn",
+      "source_ids": [
+        "S09"
+      ],
+      "verification_action": "Ưu tiên hỏi danh mục món, địa chỉ bán, khả năng đón có hẹn và đồng ý công khai.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    },
+    {
+      "id": "H03",
+      "name": "Cơ sở mắm Mệ Em",
+      "kind": "Hộ kinh doanh",
+      "area": "Vinh Mỹ cũ",
+      "source_state": "Nguồn lịch sử",
+      "source_ids": [
+        "S10"
+      ],
+      "verification_action": "Đối chiếu tên thương hiệu hiện dùng, nơi bán và sản phẩm còn hoạt động.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    },
+    {
+      "id": "H04",
+      "name": "HTX Nông nghiệp Mỹ Hải",
+      "kind": "Hợp tác xã",
+      "area": "Giang Hải cũ, xưởng được ghi ở Mỹ Cảnh",
+      "source_state": "Mới từ nguồn",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "verification_action": "Xác minh điểm bán dầu, mùa sản phẩm và quyền tham quan xưởng.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    },
+    {
+      "id": "H05",
+      "name": "Đầu mối mô hình dưa lưới Vinh Hưng",
+      "kind": "Đầu mối sản xuất",
+      "area": "Vinh Hưng cũ",
+      "source_state": "Nguồn lịch sử",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "verification_action": "Trao đổi qua xã về chủ thể vận hành hiện nay, danh mục và vụ thu hoạch.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    },
+    {
+      "id": "H06",
+      "name": "Cơ sở Mỹ nghệ Văn Thịnh",
+      "kind": "Cơ sở thủ công",
+      "area": "Vinh Hiền cũ",
+      "source_state": "Nguồn lịch sử",
+      "source_ids": [
+        "S12"
+      ],
+      "verification_action": "Xác minh còn hoạt động và có bán quà lưu niệm trực tiếp hay không.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    },
+    {
+      "id": "H07",
+      "name": "Homestay Thủy Tú",
+      "kind": "Đầu mối dịch vụ",
+      "area": "Gần bến theo nguồn du lịch",
+      "source_state": "Nguồn du lịch",
+      "source_ids": [
+        "S13"
+      ],
+      "verification_action": "Hỏi địa chỉ, tình trạng hoạt động và liên hệ công khai. Chưa xác nhận dịch vụ.",
+      "status": "unconfirmed",
+      "retail_address": null,
+      "visit_address": null,
+      "public_contact": null,
+      "retail_hours": null,
+      "visit_hours": null,
+      "booking_mode": null,
+      "consent_to_publish": null,
+      "verified_at": null
+    }
+  ],
+  "products": [
+    {
+      "id": "SP01",
+      "name": "Mắm rò",
+      "kind": "Thực phẩm chế biến",
+      "actor_id": "H01",
+      "source_ids": [
+        "S08"
+      ],
+      "verification_action": "Có tên trong bài về cơ sở. Kiểm tra quy cách, tồn và giá.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP02",
+      "name": "Mắm cá",
+      "kind": "Thực phẩm chế biến",
+      "actor_id": "H01",
+      "source_ids": [
+        "S08"
+      ],
+      "verification_action": "Xác minh loại cá và tên ghi trên nhãn.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP03",
+      "name": "Tôm chua",
+      "kind": "Thực phẩm chế biến",
+      "actor_id": "H01",
+      "source_ids": [
+        "S08"
+      ],
+      "verification_action": "Xác minh quy cách, cách bảo quản theo nhãn và điểm bán.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP04",
+      "name": "Cà pháo chua ngọt",
+      "kind": "Thực phẩm chế biến",
+      "actor_id": "H01",
+      "source_ids": [
+        "S08"
+      ],
+      "verification_action": "Hỏi sản phẩm hiện bán và kích thước hũ.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP05",
+      "name": "Mắm nêm xay nhuyễn",
+      "kind": "Thực phẩm chế biến",
+      "actor_id": "H01",
+      "source_ids": [
+        "S08"
+      ],
+      "verification_action": "Chụp nhãn và kiểm tra tên sản phẩm hiện tại.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP06",
+      "name": "Mắm truyền thống Bé Ngọc",
+      "kind": "Dòng sản phẩm",
+      "actor_id": "H02",
+      "source_ids": [
+        "S09"
+      ],
+      "verification_action": "Nguồn xác nhận cơ sở làm mắm. Từng loại và quy cách cần hỏi trực tiếp.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP07",
+      "name": "Nước mắm và mắm Mệ Em",
+      "kind": "Dòng sản phẩm",
+      "actor_id": "H03",
+      "source_ids": [
+        "S10"
+      ],
+      "verification_action": "Nguồn ghi danh mục công nghiệp nông thôn tiêu biểu năm 2023. Không dùng như nhãn OCOP.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP08",
+      "name": "Dầu lạc Mỹ Á",
+      "kind": "Dầu thực vật",
+      "actor_id": "H04",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "verification_action": "Xác minh điểm bán, nhãn chai, giá và hiệu lực giấy phân hạng trước khi gắn huy hiệu.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP09",
+      "name": "Dưa lưới Vinh Hưng",
+      "kind": "Nông sản",
+      "actor_id": "H05",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "verification_action": "Xác minh mùa, chủ thể hiện vận hành và giấy công nhận còn hiệu lực.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP10",
+      "name": "Rau hữu cơ Vinh Mỹ",
+      "kind": "Nhóm rau địa phương",
+      "actor_id": null,
+      "source_ids": [
+        "S11"
+      ],
+      "verification_action": "Nguồn nêu nhóm sản phẩm. Chưa gán chủ thể, nơi bán hoặc chứng nhận hiện hành.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP11",
+      "name": "Bộ sản phẩm lưu niệm bằng gỗ",
+      "kind": "Quà lưu niệm",
+      "actor_id": "H06",
+      "source_ids": [
+        "S12"
+      ],
+      "verification_action": "Nguồn danh mục năm 2022. Cần kiểm tra sản phẩm còn sản xuất.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    },
+    {
+      "id": "SP12",
+      "name": "Nước mắm Vinh Hiền",
+      "kind": "Đặc sản vùng",
+      "actor_id": null,
+      "source_ids": [
+        "S17"
+      ],
+      "verification_action": "Dùng kể chuyện nghề. Gắn hộ cụ thể sau khi hộ đồng ý và xác nhận sản phẩm.",
+      "status": "source_only",
+      "price_vnd": null,
+      "unit": null,
+      "certificate_status": null,
+      "verified_at": null
+    }
+  ],
+  "recommendation_candidates": [
+    {
+      "id": "G01",
+      "point_id": "P01",
+      "intent": "buy",
+      "actor_id": "H01",
+      "product_id": "SP01",
+      "label": "Tìm mua mắm rò",
+      "source_ids": [
+        "S05",
+        "S08"
+      ],
+      "verification_action": "Xác nhận nơi bán lẻ, giờ, đường đi từ Tư Hiền và giá.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G02",
+      "point_id": "P01",
+      "intent": "buy",
+      "actor_id": "H01",
+      "product_id": "SP03",
+      "label": "Tìm mua tôm chua",
+      "source_ids": [
+        "S04",
+        "S08"
+      ],
+      "verification_action": "Xác minh hộ còn bán và điểm khách nhận hàng.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G03",
+      "point_id": "P01",
+      "intent": "ask",
+      "actor_id": "H02",
+      "product_id": null,
+      "label": "Hỏi lịch nghe chuyện làm mắm",
+      "source_ids": [
+        "S04",
+        "S09"
+      ],
+      "verification_action": "Xin hộ xác nhận có tiếp khách, khung giờ, sức chứa, địa điểm.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G04",
+      "point_id": "P02",
+      "intent": "buy",
+      "actor_id": "H01",
+      "product_id": "SP03",
+      "label": "Tìm món mang về sau khi ghé biển",
+      "source_ids": [
+        "S05",
+        "S08"
+      ],
+      "verification_action": "Đo lối đi thực tế. Xác nhận hộ có nhận khách mua trực tiếp.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G05",
+      "point_id": "P02",
+      "intent": "buy",
+      "actor_id": "H06",
+      "product_id": "SP11",
+      "label": "Tìm quà gỗ địa phương",
+      "source_ids": [
+        "S05",
+        "S12"
+      ],
+      "verification_action": "Kiểm tra cơ sở còn hoạt động và sản phẩm có bán lẻ.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G06",
+      "point_id": "P05",
+      "intent": "buy",
+      "actor_id": "H02",
+      "product_id": "SP06",
+      "label": "Tìm mắm tại Diêm Trường",
+      "source_ids": [
+        "S07",
+        "S09"
+      ],
+      "verification_action": "Hỏi tên loại mắm, cửa bán, giờ và các điều kiện đặt trước.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G07",
+      "point_id": "P05",
+      "intent": "buy",
+      "actor_id": "H01",
+      "product_id": "SP05",
+      "label": "Tìm mắm nêm tại Diêm Trường",
+      "source_ids": [
+        "S07",
+        "S08"
+      ],
+      "verification_action": "Xác nhận địa chỉ mua và phương thức liên hệ.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G08",
+      "point_id": "P05",
+      "intent": "ask",
+      "actor_id": "H02",
+      "product_id": null,
+      "label": "Hỏi lịch xem một công đoạn làm mắm",
+      "source_ids": [
+        "S07",
+        "S09"
+      ],
+      "verification_action": "Chỉ bật sau khi hộ đồng ý, chốt ranh giới tham quan và lịch.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G09",
+      "point_id": "P05",
+      "intent": "ask",
+      "actor_id": "H01",
+      "product_id": null,
+      "label": "Hỏi lịch nghe chuyện nghề",
+      "source_ids": [
+        "S07",
+        "S08"
+      ],
+      "verification_action": "Loại hình đề xuất. Cần sự đồng ý và lịch hiện hành.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G10",
+      "point_id": "P09",
+      "intent": "buy",
+      "actor_id": "H03",
+      "product_id": "SP07",
+      "label": "Tìm nước mắm Mệ Em qua bản đồ",
+      "source_ids": [
+        "S10",
+        "S16"
+      ],
+      "verification_action": "Không đặt ghim hộ trong chợ. Kiểm tra điểm bán thực và đường từ chợ.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G11",
+      "point_id": "P10",
+      "intent": "ask",
+      "actor_id": "H07",
+      "product_id": null,
+      "label": "Hỏi về hoạt động ven đầm",
+      "source_ids": [
+        "S13"
+      ],
+      "verification_action": "Xác nhận dịch vụ đang hoạt động và quyền công khai.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G12",
+      "point_id": "P13",
+      "intent": "buy",
+      "actor_id": "H04",
+      "product_id": "SP08",
+      "label": "Tìm dầu lạc Mỹ Á",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "verification_action": "Kiểm tra có bán tại xưởng hay cần dùng điểm bán khác.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G13",
+      "point_id": "P13",
+      "intent": "ask",
+      "actor_id": "H04",
+      "product_id": null,
+      "label": "Hỏi lịch tìm hiểu ép dầu",
+      "source_ids": [
+        "S11"
+      ],
+      "verification_action": "Hoạt động đề xuất. Xác minh khả năng đáp ứng, thời lượng và điểm hẹn.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    },
+    {
+      "id": "G14",
+      "point_id": "P09",
+      "intent": "buy",
+      "actor_id": "H05",
+      "product_id": "SP09",
+      "label": "Tìm dưa lưới trong mùa",
+      "source_ids": [
+        "S11",
+        "S12",
+        "S16"
+      ],
+      "verification_action": "Không gán cho quầy chợ. Kiểm tra nơi bán thật và thời điểm có hàng.",
+      "status": "candidate",
+      "eligible_for_public_routing": false,
+      "travel_minutes": null,
+      "travel_mode": null,
+      "verified_at": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "@fontsource/be-vietnam-pro/400.css";
+@import "@fontsource/be-vietnam-pro/500.css";
+@import "@fontsource/be-vietnam-pro/600.css";
+@import "@fontsource/be-vietnam-pro/700.css";
+@import "./tokens.css";
+
+@layer base {
+  * {box-sizing:border-box;}
+  html {min-width:280px; scroll-padding:calc(var(--vl-header-height) + 1rem) 0 calc(var(--vl-tabs-height) + 12px);}
+  body {margin:0; background:var(--background); color:var(--foreground); font-family:var(--font-sans); font-size:1rem; line-height:1.5; letter-spacing:-.012em; font-optical-sizing:auto; -webkit-font-smoothing:antialiased;}
+  img, canvas {max-width:100%; display:block;}
+  button, input, textarea, select {font:inherit;}
+  button:not(:disabled), [role="button"]:not([aria-disabled="true"]) {cursor:pointer;}
+  a, button, summary {-webkit-tap-highlight-color:transparent; touch-action:manipulation;}
+  :is(a, button, summary):active:not(:disabled) {opacity:.83;}
+  svg.lucide {flex-shrink:0; stroke-width:1.85;}
+  :is(h1,h2,h3) {text-wrap:balance;}
+  :is(input,textarea,select) {accent-color:var(--primary);}
+  :is(a,button,summary) {transition:scale 220ms var(--ease-out),opacity 180ms,color 170ms,background-color 180ms;}
+  :focus-visible {outline:3px solid var(--ring); outline-offset:4px;}
+  ::selection {background:var(--stamp-surface);color:var(--stamp);}
+}
+@media (prefers-reduced-motion:no-preference) {
+  :where(button, a, summary):active:not(:disabled) {scale:.975; transition-duration:var(--motion-press);}
+}
+@media (prefers-reduced-motion:reduce) {
+  *, *::before, *::after {animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+}
